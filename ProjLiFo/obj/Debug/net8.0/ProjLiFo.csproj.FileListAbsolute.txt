@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\bin\Debug\net8.0\ProjLiFo.exe
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\bin\Debug\net8.0\ProjLiFo.deps.json
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\bin\Debug\net8.0\ProjLiFo.runtimeconfig.json
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\bin\Debug\net8.0\ProjLiFo.dll
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\bin\Debug\net8.0\ProjLiFo.pdb
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\obj\Debug\net8.0\ProjLiFo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\obj\Debug\net8.0\ProjLiFo.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\obj\Debug\net8.0\ProjLiFo.AssemblyInfo.cs
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\obj\Debug\net8.0\ProjLiFo.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\obj\Debug\net8.0\ProjLiFo.dll
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\obj\Debug\net8.0\refint\ProjLiFo.dll
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\obj\Debug\net8.0\ProjLiFo.pdb
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\obj\Debug\net8.0\ProjLiFo.genruntimeconfig.cache
+C:\Users\User\Desktop\Trabalho S.O\ProjLiFo\obj\Debug\net8.0\ref\ProjLiFo.dll

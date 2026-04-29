@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\bin\Debug\net8.0\ProjRoundRobin.exe
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\bin\Debug\net8.0\ProjRoundRobin.deps.json
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\bin\Debug\net8.0\ProjRoundRobin.runtimeconfig.json
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\bin\Debug\net8.0\ProjRoundRobin.dll
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\bin\Debug\net8.0\ProjRoundRobin.pdb
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\obj\Debug\net8.0\ProjRoundRobin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\obj\Debug\net8.0\ProjRoundRobin.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\obj\Debug\net8.0\ProjRoundRobin.AssemblyInfo.cs
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\obj\Debug\net8.0\ProjRoundRobin.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\obj\Debug\net8.0\ProjRoundRobin.dll
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\obj\Debug\net8.0\refint\ProjRoundRobin.dll
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\obj\Debug\net8.0\ProjRoundRobin.pdb
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\obj\Debug\net8.0\ProjRoundRobin.genruntimeconfig.cache
+C:\Users\User\Desktop\Trabalho S.O\ProjRoundRobin\obj\Debug\net8.0\ref\ProjRoundRobin.dll

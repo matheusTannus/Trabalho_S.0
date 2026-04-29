@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\bin\Debug\net8.0\ProjFiFo.exe
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\bin\Debug\net8.0\ProjFiFo.deps.json
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\bin\Debug\net8.0\ProjFiFo.runtimeconfig.json
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\bin\Debug\net8.0\ProjFiFo.dll
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\bin\Debug\net8.0\ProjFiFo.pdb
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\obj\Debug\net8.0\ProjFiFo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\obj\Debug\net8.0\ProjFiFo.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\obj\Debug\net8.0\ProjFiFo.AssemblyInfo.cs
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\obj\Debug\net8.0\ProjFiFo.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\obj\Debug\net8.0\ProjFiFo.sourcelink.json
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\obj\Debug\net8.0\ProjFiFo.dll
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\obj\Debug\net8.0\refint\ProjFiFo.dll
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\obj\Debug\net8.0\ProjFiFo.pdb
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\obj\Debug\net8.0\ProjFiFo.genruntimeconfig.cache
+C:\Users\User\Desktop\RoteirosPooll\ProjFiFo\obj\Debug\net8.0\ref\ProjFiFo.dll
